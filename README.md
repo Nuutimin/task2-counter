@@ -5,10 +5,10 @@ VI-Logging-Task 2
 Node.js REST API laskurille, toteutettu Expressillä ja Winston-lokituksella.
 
 ## Käytetyt versiot
-- Node.js: 18+
-- Express: 4.18.2
+- Node.js: 20.20.1
+- Express: 4.18.2 
 - Winston: 3.11.0
-- Mocha: 10.x
+- Mocha: 10.8.2
 
 ## Asennus
 npm install
